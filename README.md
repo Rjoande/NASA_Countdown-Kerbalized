@@ -102,3 +102,14 @@ The result is a set of audio sequences that feel grounded in real aerospace oper
 ## Feedback
 
 If you notice timing inconsistencies, missing cues, or have suggestions for additional launch systems, feel free to share feedback.
+
+## License & Source Recordings
+
+The author's own work (editing, processing and arrangement of the audio, pack structure, documentation) is licensed under **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**. See [LICENSE](LICENSE).
+
+The packs are derived from recordings of public launch broadcasts, which are not covered by that license:
+
+* NASA recordings are in the public domain; their use does not imply endorsement by NASA
+* All other recordings remain the property of their respective rights holders; no ownership is claimed
+
+If you hold the rights to a source recording and object to its use, please open an issue and the pack will be removed.
