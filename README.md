@@ -6,16 +6,7 @@ All audio sequences are derived from **real launch recordings**, reworked to fit
 
 ## Features
 
-* Multiple launch providers and programs:
-
-  * Mercury, Gemini, Apollo
-  * Soyuz and Proton
-  * Ariane 5 and Ariane 6
-  * Delta II, Delta IV, Atlas V
-  * Space Shuttle
-  * Artemis
-  * JAXA missions
-  * SpaceX: Falcon 9 and Starship (includes ambient crowd reactions, e.g. Starbase celebrations)
+* 28 packs covering launch providers and programs from 1961 to today (see [Included packs](#included-packs))
 
 * Each pack includes a complete set of audio events:
 
@@ -30,6 +21,29 @@ All audio sequences are derived from **real launch recordings**, reworked to fit
   * Enables easier **manual synchronization** with autopilot tools such as *MechJeb*
 
 * Consistent structure across all packs for easy swapping and customization
+
+## Included packs
+
+Folder names match the ones used by NCD, so each pack replaces the corresponding NCD sequence.
+
+| Program | Pack folders |
+|---|---|
+| Mercury | `Mercury3`, `MercuryAtlas6`, `MercuryAtlas7`, `MercuryAtlas9` |
+| Gemini | `Gemini3`, `Gemini8` |
+| Apollo | `Apollo08`, `Apollo10`, `Apollo11`, `Apollo12`, `Apollo13`, `Apollo16` |
+| Skylab | `Skylab` |
+| Space Shuttle | `STS-001`, `STS-002`, `STS-135` |
+| Artemis | `Artemis1` |
+| Soyuz, Proton | `Soyuz`, `Proton` |
+| Ariane | `Ariane5`, `Ariane6` |
+| Delta, Atlas | `Delta-II`, `Delta-IV`, `AtlasV` |
+| JAXA | `H2`, `H3` |
+| SpaceX | `Falcon9`, `Starship` *(includes ambient crowd reactions, e.g. Starbase celebrations)* |
+
+## Requirements
+
+* *Kerbal Space Program* 1.12.x (made on 1.12.5)
+* **[NASA CountDown (NCD)](https://github.com/linuxgurugamer/LaunchCountdownEx)** (tested with 1.3.13.1)
 
 ## Installation
 
@@ -51,11 +65,11 @@ To revert to the original audio:
 
 * Perform a **clean reinstall** of the NASA CountDown mod.
 
-## Compatibility & Dependancy Notes
+## Compatibility & Dependency Notes
 
 * Fully compatible with:
 
-  * **[NASA CountDown (NCD)](https://github.com/linuxgurugamer/LaunchCountdownEx)**, which is therefore a dependancy
+  * **[NASA CountDown (NCD)](https://github.com/linuxgurugamer/LaunchCountdownEx)**, which is therefore a dependency
 
 * Partial / experimental compatibility:
 
