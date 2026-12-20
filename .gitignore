@@ -1,0 +1,9 @@
+# Claude Code hub and session notes (local only)
+CLAUDE.md
+notes/
+
+# Audio work files (Audition sessions, raw recordings, markers): local only, ~6 GB
+NCD/
+
+# Release zips (attached to GitHub releases, not tracked)
+/*.zip
