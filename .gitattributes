@@ -1,0 +1,2 @@
+# Audio payload: never diff or normalise line endings
+*.ogg binary
