@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## v1.0.2
+
 ### Changed
 - License changed from MIT to CC BY-NC-SA 4.0 for the author's own work; source recordings stay with their rights holders.
 - README lists the 28 packs with their folder names and the required versions of KSP and NASA CountDown.
