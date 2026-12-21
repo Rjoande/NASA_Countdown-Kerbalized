@@ -4,6 +4,8 @@ This project provides a collection of **kerbalized launch audio packs** for *Ker
 
 All audio sequences are derived from **real launch recordings**, reworked to fit the Kerbal universe while preserving the structure, pacing, and atmosphere of actual mission countdowns.
 
+What changed in each release is in the [changelog](CHANGELOG.md); what is planned next is in the [roadmap](ROADMAP.md).
+
 ## Features
 
 * 28 packs covering launch providers and programs from 1961 to today (see [Included packs](#included-packs))
