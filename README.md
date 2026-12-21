@@ -100,6 +100,7 @@ The result is a set of audio sequences that feel grounded in real aerospace oper
 * Audio playback follows in-game time; under low performance (physics slowdown), it may become choppy or discontinuous
   * Clips are edited to center key phrases where possible, but this cannot always be guaranteed
   * This is a limitation of NCD/LCD design and overall game performance, not of the audio packs themselves
+  * [FPS Throttle](https://github.com/Rjoande/FPS-Throttle) can help: it lightens the game's load while the frame rate is low, which reduces the slowdown with heavy craft on the pad
 
 ## Feedback
 
