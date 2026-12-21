@@ -3,7 +3,7 @@ CLAUDE.md
 notes/
 
 # Audio work files (Audition sessions, raw recordings, markers): local only, ~6 GB
-NCD/
+audio_work/
 
 # Release zips (attached to GitHub releases, not tracked)
 /*.zip
