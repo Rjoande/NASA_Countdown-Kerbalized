@@ -1,3 +1,7 @@
+![NASA Countdown Kerbalized](https://rjoande.github.io/headers/nasa-countdown.jpg)
+
+[![Version](https://img.shields.io/github/v/release/Rjoande/NASA_Countdown-Kerbalized?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/NASA_Countdown-Kerbalized/releases)
+
 # Kerbalized Launch Audio Packs for NASA CountDown
 
 This project provides a collection of **kerbalized launch audio packs** for *Kerbal Space Program*, designed for use with the **[NASA CountDown (NCD)](https://github.com/linuxgurugamer/LaunchCountdownEx)** mod.
