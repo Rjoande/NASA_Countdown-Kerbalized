@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## v1.0.3
+
+### Changed
+- Source recordings and their rights holders are listed in `NASA_CountdownKerbalized_NOTICE.txt`; `LICENSE` holds only the CC BY-NC-SA 4.0 text.
+
+### Fixed
+- Pack `STS-002` renamed to `STS-003`: its audio is from STS-3. When updating, delete the old `STS-002` folder.
+
 ## v1.0.2
 
 ### Changed

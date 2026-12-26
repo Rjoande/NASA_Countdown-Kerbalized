@@ -1,3 +1,7 @@
+![NASA Countdown Kerbalized](https://rjoande.github.io/headers/nasa-countdown.jpg)
+
+[![Version](https://img.shields.io/github/v/release/Rjoande/NASA_Countdown-Kerbalized?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/NASA_Countdown-Kerbalized/releases)
+
 # Kerbalized Launch Audio Packs for NASA CountDown
 
 This project provides a collection of **kerbalized launch audio packs** for *Kerbal Space Program*, designed for use with the **[NASA CountDown (NCD)](https://github.com/linuxgurugamer/LaunchCountdownEx)** mod.
@@ -26,7 +30,7 @@ What changed in each release is in the [changelog](CHANGELOG.md); what is planne
 
 ## Included packs
 
-Folder names match the ones used by NCD, so each pack replaces the corresponding NCD sequence.
+Packs whose folder name matches an NCD one replace it; the others are added alongside.
 
 | Program | Pack folders |
 |---|---|
@@ -34,7 +38,7 @@ Folder names match the ones used by NCD, so each pack replaces the corresponding
 | Gemini | `Gemini3`, `Gemini8` |
 | Apollo | `Apollo08`, `Apollo10`, `Apollo11`, `Apollo12`, `Apollo13`, `Apollo16` |
 | Skylab | `Skylab` |
-| Space Shuttle | `STS-001`, `STS-002`, `STS-135` |
+| Space Shuttle | `STS-001`, `STS-003`, `STS-135` |
 | Artemis | `Artemis1` |
 | Soyuz, Proton | `Soyuz`, `Proton` |
 | Ariane | `Ariane5`, `Ariane6` |
@@ -110,9 +114,44 @@ If you notice timing inconsistencies, missing cues, or have suggestions for addi
 
 The author's own work (editing, processing and arrangement of the audio, pack structure, documentation) is licensed under **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**. See [LICENSE](LICENSE).
 
-The packs are derived from recordings of public launch broadcasts, which are not covered by that license:
+The packs are derived from recordings of public launch broadcasts, which are **not** covered by that license:
 
-* NASA recordings are in the public domain; their use does not imply endorsement by NASA
+* NASA recordings are generally not subject to copyright in the United States; their use does not imply endorsement by NASA
 * All other recordings remain the property of their respective rights holders; no ownership is claimed
 
+| Pack | Source video (YouTube channel) | Rights holder of the recording |
+|---|---|---|
+| `Mercury3` | [lunarmodule5](https://www.youtube.com/watch?v=x7FIrUWDZto) | NASA |
+| `MercuryAtlas6` | [Retro Space HD](https://www.youtube.com/watch?v=FQV9ittE5QA) | NASA |
+| `MercuryAtlas7` | [Retro Space HD](https://www.youtube.com/watch?v=jnU12tFtM9Q) | NASA |
+| `MercuryAtlas9` | [Manned Space](https://www.youtube.com/watch?v=Fg_lNclsBDg) | NASA |
+| `Gemini3` | [Retro Space HD](https://www.youtube.com/watch?v=K4XIdz0WXxI) | NASA |
+| `Gemini8` | [Retro Space HD](https://www.youtube.com/watch?v=Qqw-_-tfthg) | NASA |
+| `Apollo08` | [lunarmodule5](https://www.youtube.com/watch?v=fWJDVLHslds) | NASA |
+| `Apollo10` | [lunarmodule5](https://www.youtube.com/watch?v=a4CASyHrEHc) | NASA |
+| `Apollo11` | [lunarmodule5](https://www.youtube.com/watch?v=TmHABUfjYPI) | NASA |
+| `Apollo12` | [lunarmodule5](https://www.youtube.com/watch?v=sjSuzpFsAMk) | NASA |
+| `Apollo13` | [lunarmodule5](https://www.youtube.com/watch?v=7C3NAj4jCb0) | NASA |
+| `Apollo16` | [lunarmodule5](https://www.youtube.com/watch?v=_PEGi3k6yNQ) | NASA |
+| `Skylab` | [RogerRollDiscovery NASA](https://www.youtube.com/watch?v=NsW86kNLu1k) | NASA (to be confirmed) |
+| `STS-001` | [lunarmodule5](https://www.youtube.com/watch?v=yf0Z3A2puN8) | NASA |
+| `STS-003` | [lunarmodule5](https://www.youtube.com/watch?v=5aOUJudV3QY) | NASA |
+| `STS-135` | [lunarmodule5](https://www.youtube.com/watch?v=5iY1iXR-aII) | NASA |
+| `Artemis1` | [NASA](https://www.youtube.com/watch?v=CMLD0Lp0JBg) | NASA |
+| `Soyuz` | [APT](https://www.youtube.com/watch?v=2ou_zYxfvts) | Roscosmos / NASA (to be confirmed) |
+| `Proton` | [SciNews](https://www.youtube.com/watch?v=cjHh4kMMtyM) | International Launch Services / Roscosmos \* |
+| `Ariane5` | [European Space Agency, ESA](https://www.youtube.com/watch?v=UaYZieeCX68) | ESA \* |
+| `Ariane6` | [European Space Agency, ESA](https://www.youtube.com/watch?v=uCf-mN7ABWk) | ESA \* |
+| `Delta-II` | [Retro Space HD](https://www.youtube.com/watch?v=5RXX0-oFIbA) | NASA (to be confirmed) |
+| `Delta-IV` | [VideoFromSpace](https://www.youtube.com/watch?v=OgSdkzAYkFs) | United Launch Alliance \* |
+| `AtlasV` | [VideoFromSpace](https://www.youtube.com/watch?v=I4GH5SSVMww) | United Launch Alliance \* |
+| `H2` | [JAXA](https://www.youtube.com/watch?v=Po-BSAoDrJs) | MHI / JAXA \* |
+| `H3` | [ANNnewsCH](https://www.youtube.com/watch?v=iKxYAKfbjYM) | TV Asahi (ANN) \* |
+| `Falcon9` | [SpaceX](https://www.youtube.com/watch?v=xY96v0OIcK4) | SpaceX \* |
+| `Starship` | [SpaceX](https://www.youtube.com/watch?v=-1wcilQ58hI) | SpaceX \* |
+
+\* Permission requested in December 2026. If it is refused, the pack will be removed or rebuilt from another source.
+
 If you hold the rights to a source recording and object to its use, please open an issue and the pack will be removed.
+
+Kerbal Space Program, the Kerbals and all related characters, names, marks and settings belong to their respective owners. They appear here as fan content and are not covered by this license. This project is not affiliated with or endorsed by the owners of Kerbal Space Program.
