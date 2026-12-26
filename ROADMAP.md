@@ -4,8 +4,7 @@ Planned changes. Nothing here is a promise: order and scope may change.
 
 ## Next
 
-### Added
-- README: source and rights holder for each audio pack.
+- Nothing planned.
 
 ## Later
 

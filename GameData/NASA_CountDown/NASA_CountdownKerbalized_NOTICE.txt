@@ -1,0 +1,128 @@
+NASA Countdown Kerbalized
+Copyright (c) 2026 Rjoande
+https://github.com/Rjoande/NASA_Countdown-Kerbalized
+
+This notice covers only the files of NASA Countdown Kerbalized, not the
+NASA CountDown mod installed in the same folder.
+
+LICENSE
+-------
+
+The author's own work (editing, cleaning, processing and arrangement of the
+audio, pack structure, documentation) is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA
+4.0). The full text is in the LICENSE file of the release and at:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Releases 1.0.0 and 1.0.1 were published under the MIT License; CC BY-NC-SA
+4.0 applies from release 1.0.2 onward.
+
+SOURCE RECORDINGS
+-----------------
+
+The packs are derived from recordings of public launch broadcasts, edited
+and rearranged. The recordings are NOT covered by the license above.
+
+* NASA recordings are generally not subject to copyright in the United
+  States. Their use does not imply endorsement by NASA.
+* All other recordings remain the property of their respective rights
+  holders. No ownership is claimed over them.
+
+Mercury3
+    Source: lunarmodule5, https://www.youtube.com/watch?v=x7FIrUWDZto
+    Rights holder: NASA
+MercuryAtlas6
+    Source: Retro Space HD, https://www.youtube.com/watch?v=FQV9ittE5QA
+    Rights holder: NASA
+MercuryAtlas7
+    Source: Retro Space HD, https://www.youtube.com/watch?v=jnU12tFtM9Q
+    Rights holder: NASA
+MercuryAtlas9
+    Source: Manned Space, https://www.youtube.com/watch?v=Fg_lNclsBDg
+    Rights holder: NASA
+Gemini3
+    Source: Retro Space HD, https://www.youtube.com/watch?v=K4XIdz0WXxI
+    Rights holder: NASA
+Gemini8
+    Source: Retro Space HD, https://www.youtube.com/watch?v=Qqw-_-tfthg
+    Rights holder: NASA
+Apollo08
+    Source: lunarmodule5, https://www.youtube.com/watch?v=fWJDVLHslds
+    Rights holder: NASA
+Apollo10
+    Source: lunarmodule5, https://www.youtube.com/watch?v=a4CASyHrEHc
+    Rights holder: NASA
+Apollo11
+    Source: lunarmodule5, https://www.youtube.com/watch?v=TmHABUfjYPI
+    Rights holder: NASA
+Apollo12
+    Source: lunarmodule5, https://www.youtube.com/watch?v=sjSuzpFsAMk
+    Rights holder: NASA
+Apollo13
+    Source: lunarmodule5, https://www.youtube.com/watch?v=7C3NAj4jCb0
+    Rights holder: NASA
+Apollo16
+    Source: lunarmodule5, https://www.youtube.com/watch?v=_PEGi3k6yNQ
+    Rights holder: NASA
+Skylab
+    Source: RogerRollDiscovery NASA, https://www.youtube.com/watch?v=NsW86kNLu1k
+    Rights holder: NASA (to be confirmed)
+STS-001
+    Source: lunarmodule5, https://www.youtube.com/watch?v=yf0Z3A2puN8
+    Rights holder: NASA
+STS-003
+    Source: lunarmodule5, https://www.youtube.com/watch?v=5aOUJudV3QY
+    Rights holder: NASA
+STS-135
+    Source: lunarmodule5, https://www.youtube.com/watch?v=5iY1iXR-aII
+    Rights holder: NASA
+Artemis1
+    Source: NASA, https://www.youtube.com/watch?v=CMLD0Lp0JBg
+    Rights holder: NASA
+Soyuz
+    Source: APT, https://www.youtube.com/watch?v=2ou_zYxfvts
+    Rights holder: Roscosmos / NASA (to be confirmed)
+Proton
+    Source: SciNews, https://www.youtube.com/watch?v=cjHh4kMMtyM
+    Rights holder: International Launch Services / Roscosmos (*)
+Ariane5
+    Source: European Space Agency, ESA, https://www.youtube.com/watch?v=UaYZieeCX68
+    Rights holder: ESA (*)
+Ariane6
+    Source: European Space Agency, ESA, https://www.youtube.com/watch?v=uCf-mN7ABWk
+    Rights holder: ESA (*)
+Delta-II
+    Source: Retro Space HD, https://www.youtube.com/watch?v=5RXX0-oFIbA
+    Rights holder: NASA (to be confirmed)
+Delta-IV
+    Source: VideoFromSpace, https://www.youtube.com/watch?v=OgSdkzAYkFs
+    Rights holder: United Launch Alliance (*)
+AtlasV
+    Source: VideoFromSpace, https://www.youtube.com/watch?v=I4GH5SSVMww
+    Rights holder: United Launch Alliance (*)
+H2
+    Source: JAXA, https://www.youtube.com/watch?v=Po-BSAoDrJs
+    Rights holder: MHI / JAXA (*)
+H3
+    Source: ANNnewsCH, https://www.youtube.com/watch?v=iKxYAKfbjYM
+    Rights holder: TV Asahi (ANN) (*)
+Falcon9
+    Source: SpaceX, https://www.youtube.com/watch?v=xY96v0OIcK4
+    Rights holder: SpaceX (*)
+Starship
+    Source: SpaceX, https://www.youtube.com/watch?v=-1wcilQ58hI
+    Rights holder: SpaceX (*)
+
+(*) Permission requested in December 2026. If it is refused, the pack will
+be removed or rebuilt from another source.
+
+If you hold the rights to a source recording and object to its use, please
+open an issue on the GitHub repository and the pack will be removed.
+
+KERBAL SPACE PROGRAM
+--------------------
+
+Kerbal Space Program, the Kerbals and all related characters, names, marks
+and settings belong to their respective owners. They appear here as fan
+content and are not covered by this license. This project is not affiliated
+with or endorsed by the owners of Kerbal Space Program.
