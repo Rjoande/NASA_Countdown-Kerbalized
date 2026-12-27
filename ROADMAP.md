@@ -4,7 +4,8 @@ Planned changes. Nothing here is a promise: order and scope may change.
 
 ## Next
 
-- Nothing planned.
+### Changed
+- Audio packs moved to their own folder: installing no longer overwrites NASA CountDown's files.
 
 ## Later
 
