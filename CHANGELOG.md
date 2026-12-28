@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.4
+
+### Removed
+- Pack `H2`: JAXA did not grant permission to use its recording. When updating, delete the old `H2` folder.
+
 ## v1.0.3
 
 ### Changed
