@@ -12,7 +12,7 @@ What changed in each release is in the [changelog](CHANGELOG.md); what is planne
 
 ## Features
 
-* 28 packs covering launch providers and programs from 1961 to today (see [Included packs](#included-packs))
+* 27 packs covering launch providers and programs from 1961 to today (see [Included packs](#included-packs))
 
 * Each pack includes a complete set of audio events:
 
@@ -43,7 +43,7 @@ Packs whose folder name matches an NCD one replace it; the others are added alon
 | Soyuz, Proton | `Soyuz`, `Proton` |
 | Ariane | `Ariane5`, `Ariane6` |
 | Delta, Atlas | `Delta-II`, `Delta-IV`, `AtlasV` |
-| JAXA | `H2`, `H3` |
+| JAXA | `H3` |
 | SpaceX | `Falcon9`, `Starship` *(includes ambient crowd reactions, e.g. Starbase celebrations)* |
 
 ## Requirements
@@ -145,7 +145,6 @@ The packs are derived from recordings of public launch broadcasts, which are **n
 | `Delta-II` | [Retro Space HD](https://www.youtube.com/watch?v=5RXX0-oFIbA) | NASA (to be confirmed) |
 | `Delta-IV` | [VideoFromSpace](https://www.youtube.com/watch?v=OgSdkzAYkFs) | United Launch Alliance \* |
 | `AtlasV` | [VideoFromSpace](https://www.youtube.com/watch?v=I4GH5SSVMww) | United Launch Alliance \* |
-| `H2` | [JAXA](https://www.youtube.com/watch?v=Po-BSAoDrJs) | MHI / JAXA \* |
 | `H3` | [ANNnewsCH](https://www.youtube.com/watch?v=iKxYAKfbjYM) | TV Asahi (ANN) \* |
 | `Falcon9` | [SpaceX](https://www.youtube.com/watch?v=xY96v0OIcK4) | SpaceX \* |
 | `Starship` | [SpaceX](https://www.youtube.com/watch?v=-1wcilQ58hI) | SpaceX \* |

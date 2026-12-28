@@ -100,9 +100,6 @@ Delta-IV
 AtlasV
     Source: VideoFromSpace, https://www.youtube.com/watch?v=I4GH5SSVMww
     Rights holder: United Launch Alliance (*)
-H2
-    Source: JAXA, https://www.youtube.com/watch?v=Po-BSAoDrJs
-    Rights holder: MHI / JAXA (*)
 H3
     Source: ANNnewsCH, https://www.youtube.com/watch?v=iKxYAKfbjYM
     Rights holder: TV Asahi (ANN) (*)
