@@ -15,4 +15,4 @@ Planned changes. Nothing here is a promise: order and scope may change.
 - CNSA Long March countdown pack (thanks Tsing Shi Tao).
 
 ### Change
-- Audio packs rebuilt from public-domain and freely licensed recordings.
+- Audio packs based on NASA recordings, plus original themed packs in place of the other broadcasts.
